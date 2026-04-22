@@ -6,15 +6,36 @@
     <title>Orbit</title>
     <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-        <link rel="stylesheet" href="./public/style/style.css">
+        <link rel="stylesheet" href="/public/style/style.css">
 </head>
 <body>
     <section class="Portfolio">
-        <div class="container max-w-5xl mx-auto px-4">
+        <div class="container max-w-7xl mx-auto px-4 py-20">
             <div class="portfolio-cards grid lg:grid-cols-3 md:grid-cols-2 gap-4">
-                
+                <div class="portfolio-card  overflow-hidden flex flex-col gap-4 shadow-sm border  border-white   rounded-xl relative  hover:-translate-y-2 transition-transform duration-300 ease-in-out ">
+                    <div class="feature absolute top-[16px] left-[16px] font-sans px-5 py-1.5 bg-[#ffffff] text-[#0ea5e9] text-[13px] font-bold border rounded-[50px] shadow-[0_4px_12px_rgba(0,0,0,0.1)]  ">
+                        Web Design
+                    </div>
+                    <div class="portfolio-card-image  ">
+                        <img src="./public/assets/images/portfolio-2.webp" loading="lazy">
+                    </div>
+                    <div class="portfolio-card-text border-b border-[#4755691a] px-6 py-2 ">
+                        <h2 class="font-bold text-lg mb-2 font-sans">Corporate Dashboard System</h2>
+                        <p class="text-[.875rem] text-zinc-400 font-sans pb-2 ">Pellentesque habitant morbi tristique senectus et netus.</p>
+                    </div>
+                    <div class="portfolio-card-details flex justify-between items-center px-6 mb-5 ">
+                        <div class="portfolio-card-details-first flex gap-5">
+                            <span class="text-[.8rem] font-medium border rounded-xl px-1 flex items-center justify-center border-[#0ea5e91f] bg-[#0ea5e91f] text-[#0ea5e9]  ">Angular</span>
+                            <span class="text-[.8rem] font-medium border rounded-xl px-1 flex items-center justify-center border-[#0ea5e91f] bg-[#0ea5e91f] text-[#0ea5e9] ">Python</span>
+                        </div>
+                        <div class="portfolio-card-details-second">
+                            <span class="text-[.8125rem] font-semibold text-[#47556980]">2024</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
+    <script src="./public/script/script.js"></script>
 </body>
 </html>
